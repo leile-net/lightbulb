@@ -88,7 +88,7 @@ async function load() {
       if (error) return console.error(lasttogglederr);
 
       let historylimit = 0
-      if (showingmore){
+      if (showingmore || historydat1.length<5){
          historylimit = historydat1.length;
       } else{
         console.log("not showing more")
